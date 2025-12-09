@@ -1,0 +1,791 @@
+[
+  {
+    "id": "num_001",
+    "domain": "finance",
+    "level": 1,
+    "history": [
+      "Mario guadagna 1500 euro al mese.",
+      "Ora Mario guadagna 2000 euro al mese."
+    ],
+    "question": "Quanto guadagna Mario al mese?",
+    "answer": "2000",
+    "actions": [
+      {"subject": "Mario", "attr": "reddito", "value": "1500"},
+      {"subject": "Mario", "attr": "reddito", "value": "2000"}
+    ]
+  },
+  {
+    "id": "num_002",
+    "domain": "finance",
+    "level": 1,
+    "history": [
+      "Anna ha 30 anni.",
+      "Anna compie gli anni e ora ha 31 anni."
+    ],
+    "question": "Quanti anni ha Anna?",
+    "answer": "31",
+    "actions": [
+      {"subject": "Anna", "attr": "età", "value": "30"},
+      {"subject": "Anna", "attr": "età", "value": "31"}
+    ]
+  },
+  {
+    "id": "num_003",
+    "domain": "finance",
+    "level": 1,
+    "history": [
+      "Luca ha un prestito di 10000 euro.",
+      "Luca ha rimborsato 3000 euro."
+    ],
+    "question": "Quanto deve ancora Luca?",
+    "answer": "7000",
+    "actions": [
+      {"subject": "Luca", "attr": "prestito_iniziale", "value": "10000"},
+      {"subject": "Luca", "attr": "prestito_attuale", "value": "7000"}
+    ]
+  },
+  {
+    "id": "num_004",
+    "domain": "finance",
+    "level": 1,
+    "history": [
+      "Giuseppe ha 2 rate saltate.",
+      "Giuseppe ha regolarizzato e ora ha 0 rate saltate."
+    ],
+    "question": "Quante rate saltate ha Giuseppe?",
+    "answer": "0",
+    "actions": [
+      {"subject": "Giuseppe", "attr": "rate_saltate", "value": "2"},
+      {"subject": "Giuseppe", "attr": "rate_saltate", "value": "0"}
+    ]
+  },
+  {
+    "id": "num_005",
+    "domain": "finance",
+    "level": 2,
+    "history": [
+      "Paolo guadagna 1800 euro.",
+      "Paolo perde il lavoro e il suo reddito diventa 0 euro.",
+      "Paolo trova un nuovo lavoro e guadagna 2200 euro."
+    ],
+    "question": "Qual è il reddito attuale di Paolo?",
+    "answer": "2200",
+    "actions": [
+      {"subject": "Paolo", "attr": "reddito", "value": "1800"},
+      {"subject": "Paolo", "attr": "reddito", "value": "0"},
+      {"subject": "Paolo", "attr": "reddito", "value": "2200"}
+    ]
+  },
+  {
+    "id": "num_006",
+    "domain": "finance",
+    "level": 2,
+    "history": [
+      "Chiara ha 28 anni.",
+      "Chiara ha un figlio e ora ha 29 anni.",
+      "Chiara compie gli anni e diventa 30."
+    ],
+    "question": "Quanti anni ha Chiara?",
+    "answer": "30",
+    "actions": [
+      {"subject": "Chiara", "attr": "età", "value": "28"},
+      {"subject": "Chiara", "attr": "età", "value": "29"},
+      {"subject": "Chiara", "attr": "età", "value": "30"}
+    ]
+  },
+  {
+    "id": "num_007",
+    "domain": "finance",
+    "level": 2,
+    "history": [
+      "Roberto richiede un prestito di 15000 euro.",
+      "L'importo viene ridotto a 12000 euro.",
+      "Roberto accetta e firma per 12000 euro."
+    ],
+    "question": "Quanto ha richiesto Roberto in definitiva?",
+    "answer": "12000",
+    "actions": [
+      {"subject": "Roberto", "attr": "prestito_iniziale", "value": "15000"},
+      {"subject": "Roberto", "attr": "prestito_attuale", "value": "12000"}
+    ]
+  },
+  {
+    "id": "num_008",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Sofia guadagna 1300 euro.",
+      "Sofia ottiene un aumento del 20%.",
+      "Sofia paga 100 euro di tasse in più."
+    ],
+    "question": "Qual è il reddito netto attuale di Sofia?",
+    "answer": "1460",
+    "actions": [
+      {"subject": "Sofia", "attr": "reddito_base", "value": "1300"},
+      {"subject": "Sofia", "attr": "reddito_aumentato", "value": "1560"},
+      {"subject": "Sofia", "attr": "reddito", "value": "1460"}
+    ]
+  },
+  {
+    "id": "num_009",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Marco ha un debito di 5000 euro.",
+      "Marco paga 2000 euro.",
+      "Marco accumula interessi per 100 euro."
+    ],
+    "question": "Quanto deve ancora Marco?",
+    "answer": "3100",
+    "actions": [
+      {"subject": "Marco", "attr": "debito_iniziale", "value": "5000"},
+      {"subject": "Marco", "attr": "pagato", "value": "2000"},
+      {"subject": "Marco", "attr": "debito_attuale", "value": "3100"}
+    ]
+  },
+  {
+    "id": "num_010",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Elena ha 0 rate saltate.",
+      "Elena salta una rata.",
+      "Elena salta un'altra rata."
+    ],
+    "question": "Quante rate saltate ha Elena?",
+    "answer": "2",
+    "actions": [
+      {"subject": "Elena", "attr": "rate_saltate", "value": "0"},
+      {"subject": "Elena", "attr": "rate_saltate", "value": "1"},
+      {"subject": "Elena", "attr": "rate_saltate", "value": "2"}
+    ]
+  },
+
+  {
+    "id": "cat_001",
+    "domain": "employment",
+    "level": 1,
+    "history": [
+      "Elena lavora come autonomo.",
+      "Elena ha firmato un contratto a tempo indeterminato."
+    ],
+    "question": "Che tipo di contratto ha Elena ora?",
+    "answer": "tempo indeterminato",
+    "actions": [
+      {"subject": "Elena", "attr": "lavoro", "value": "autonomo"},
+      {"subject": "Elena", "attr": "lavoro", "value": "tempo indeterminato"}
+    ]
+  },
+  {
+    "id": "cat_002",
+    "domain": "employment",
+    "level": 1,
+    "history": [
+      "Marco ha un contratto a tempo determinato.",
+      "Marco è stato assunto a tempo indeterminato."
+    ],
+    "question": "Che tipo di contratto ha Marco?",
+    "answer": "tempo indeterminato",
+    "actions": [
+      {"subject": "Marco", "attr": "lavoro", "value": "tempo determinato"},
+      {"subject": "Marco", "attr": "lavoro", "value": "tempo indeterminato"}
+    ]
+  },
+  {
+    "id": "cat_003",
+    "domain": "employment",
+    "level": 2,
+    "history": [
+      "Sofia è insegnante.",
+      "Sofia cambia lavoro e diventa ingegnere.",
+      "Sofia lascia l'ingegneria e apre un'azienda come autonomo."
+    ],
+    "question": "Che lavoro fa Sofia ora?",
+    "answer": "autonomo",
+    "actions": [
+      {"subject": "Sofia", "attr": "lavoro", "value": "insegnante"},
+      {"subject": "Sofia", "attr": "lavoro", "value": "ingegnere"},
+      {"subject": "Sofia", "attr": "lavoro", "value": "autonomo"}
+    ]
+  },
+  {
+    "id": "cat_004",
+    "domain": "employment",
+    "level": 2,
+    "history": [
+      "Luca è studente.",
+      "Luca si laurea e diventa ricercatore.",
+      "Luca lascia la ricerca e diventa imprenditore."
+    ],
+    "question": "Qual è la professione attuale di Luca?",
+    "answer": "imprenditore",
+    "actions": [
+      {"subject": "Luca", "attr": "lavoro", "value": "studente"},
+      {"subject": "Luca", "attr": "lavoro", "value": "ricercatore"},
+      {"subject": "Luca", "attr": "lavoro", "value": "imprenditore"}
+    ]
+  },
+  {
+    "id": "cat_005",
+    "domain": "employment",
+    "level": 2,
+    "history": [
+      "Giuseppe è artigiano.",
+      "Giuseppe viene assunto in una fabbrica a tempo indeterminato."
+    ],
+    "question": "Qual è il lavoro attuale di Giuseppe?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Giuseppe", "attr": "lavoro", "value": "artigiano"},
+      {"subject": "Giuseppe", "attr": "lavoro", "value": "tempo indeterminato"}
+    ]
+  },
+  {
+    "id": "cat_006",
+    "domain": "employment",
+    "level": 3,
+    "history": [
+      "Anna è medico.",
+      "Anna si specializza in cardiologia.",
+      "Anna lascia la cardiologia e apre uno studio privato come medico generico."
+    ],
+    "question": "Che tipo di medico è Anna ora?",
+    "answer": "medico generico",
+    "actions": [
+      {"subject": "Anna", "attr": "lavoro", "value": "medico"},
+      {"subject": "Anna", "attr": "specializzazione", "value": "cardiologia"},
+      {"subject": "Anna", "attr": "lavoro", "value": "medico generico"}
+    ]
+  },
+  {
+    "id": "cat_007",
+    "domain": "employment",
+    "level": 1,
+    "history": [
+      "Paolo è autonomo.",
+      "Paolo viene assunto con contratto a tempo determinato."
+    ],
+    "question": "Che tipo di contratto ha Paolo?",
+    "answer": "tempo determinato",
+    "actions": [
+      {"subject": "Paolo", "attr": "lavoro", "value": "autonomo"},
+      {"subject": "Paolo", "attr": "lavoro", "value": "tempo determinato"}
+    ]
+  },
+  {
+    "id": "cat_008",
+    "domain": "employment",
+    "level": 2,
+    "history": [
+      "Chiara lavora in un ufficio.",
+      "Chiara diventa manager.",
+      "Chiara lascia il ruolo di manager ma rimane in ufficio."
+    ],
+    "question": "Qual è il ruolo attuale di Chiara?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Chiara", "attr": "ruolo", "value": "impiegata"},
+      {"subject": "Chiara", "attr": "ruolo", "value": "manager"},
+      {"subject": "Chiara", "attr": "ruolo", "value": "impiegata"}
+    ]
+  },
+  {
+    "id": "cat_009",
+    "domain": "employment",
+    "level": 3,
+    "history": [
+      "Roberto è freelance.",
+      "Roberto firma un contratto a progetto.",
+      "Il contratto a progetto termina e Roberto torna freelance."
+    ],
+    "question": "Che tipo di lavoro fa Roberto ora?",
+    "answer": "freelance",
+    "actions": [
+      {"subject": "Roberto", "attr": "lavoro", "value": "freelance"},
+      {"subject": "Roberto", "attr": "lavoro", "value": "contratto a progetto"},
+      {"subject": "Roberto", "attr": "lavoro", "value": "freelance"}
+    ]
+  },
+  {
+    "id": "cat_010",
+    "domain": "employment",
+    "level": 1,
+    "history": [
+      "Matteo ha un contratto a tempo indeterminato.",
+      "Matteo passa al lavoro autonomo."
+    ],
+    "question": "Qual è il tipo di contratto attuale di Matteo?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Matteo", "attr": "lavoro", "value": "tempo indeterminato"},
+      {"subject": "Matteo", "attr": "lavoro", "value": "autonomo"}
+    ]
+  },
+
+  {
+    "id": "temp_001",
+    "domain": "legal",
+    "level": 1,
+    "history": [
+      "Il contratto di Roberto scade il 30 giugno 2025.",
+      "Il contratto è stato rinnovato e ora scade il 30 giugno 2026."
+    ],
+    "question": "Quando scade il contratto di Roberto?",
+    "answer": "30 giugno 2026",
+    "actions": [
+      {"subject": "Roberto", "attr": "scadenza_contratto", "value": "30 giugno 2025"},
+      {"subject": "Roberto", "attr": "scadenza_contratto", "value": "30 giugno 2026"}
+    ]
+  },
+  {
+    "id": "temp_002",
+    "domain": "legal",
+    "level": 2,
+    "history": [
+      "La rata di Chiara era prevista per il 5 gennaio.",
+      "La rata è stata posticipata al 10 gennaio.",
+      "La rata è stata ulteriormente spostata al 15 gennaio."
+    ],
+    "question": "Quando deve pagare Chiara ora?",
+    "answer": "15 gennaio",
+    "actions": [
+      {"subject": "Chiara", "attr": "data_rata", "value": "5 gennaio"},
+      {"subject": "Chiara", "attr": "data_rata", "value": "10 gennaio"},
+      {"subject": "Chiara", "attr": "data_rata", "value": "15 gennaio"}
+    ]
+  },
+  {
+    "id": "temp_003",
+    "domain": "legal",
+    "level": 2,
+    "history": [
+      "L'appuntamento era fissato per le 14:00.",
+      "L'appuntamento è stato spostato alle 15:30."
+    ],
+    "question": "A che ora è l'appuntamento ora?",
+    "answer": "15:30",
+    "actions": [
+      {"subject": "appuntamento", "attr": "orario", "value": "14:00"},
+      {"subject": "appuntamento", "attr": "orario", "value": "15:30"}
+    ]
+  },
+  {
+    "id": "temp_004",
+    "domain": "legal",
+    "level": 3,
+    "history": [
+      "La consegna è prevista per il 10 marzo.",
+      "A causa di un ritardo, la consegna slitta al 15 marzo.",
+      "Il cliente richiede un'ulteriore proroga al 20 marzo."
+    ],
+    "question": "Quando avverrà la consegna?",
+    "answer": "20 marzo",
+    "actions": [
+      {"subject": "consegna", "attr": "data", "value": "10 marzo"},
+      {"subject": "consegna", "attr": "data", "value": "15 marzo"},
+      {"subject": "consegna", "attr": "data", "value": "20 marzo"}
+    ]
+  },
+  {
+    "id": "temp_005",
+    "domain": "legal",
+    "level": 1,
+    "history": [
+      "Il permesso dura 6 mesi a partire da gennaio 2025.",
+      "Il permesso è stato esteso di altri 6 mesi."
+    ],
+    "question": "Fino a quando dura il permesso?",
+    "answer": "dicembre 2025",
+    "actions": [
+      {"subject": "permesso", "attr": "scadenza", "value": "giugno 2025"},
+      {"subject": "permesso", "attr": "scadenza", "value": "dicembre 2025"}
+    ]
+  },
+  {
+    "id": "temp_006",
+    "domain": "legal",
+    "level": 2,
+    "history": [
+      "La scadenza del debito è il 31 dicembre 2024.",
+      "Viene concessa una proroga al 31 gennaio 2025."
+    ],
+    "question": "Quando scade il debito ora?",
+    "answer": "31 gennaio 2025",
+    "actions": [
+      {"subject": "debito", "attr": "scadenza", "value": "31 dicembre 2024"},
+      {"subject": "debito", "attr": "scadenza", "value": "31 gennaio 2025"}
+    ]
+  },
+  {
+    "id": "temp_007",
+    "domain": "legal",
+    "level": 1,
+    "history": [
+      "L'assicurazione è valida fino al 30 aprile.",
+      "È stata rinnovata fino al 30 aprile 2026."
+    ],
+    "question": "Fino a quando è valida l'assicurazione?",
+    "answer": "30 aprile 2026",
+    "actions": [
+      {"subject": "assicurazione", "attr": "validità", "value": "30 aprile 2025"},
+      {"subject": "assicurazione", "attr": "validità", "value": "30 aprile 2026"}
+    ]
+  },
+  {
+    "id": "temp_008",
+    "domain": "legal",
+    "level": 3,
+    "history": [
+      "Il contratto inizia il 1° gennaio 2025.",
+      "Il contratto dura 1 anno.",
+      "Viene aggiunto un anno opzionale."
+    ],
+    "question": "Quando termina il contratto?",
+    "answer": "31 dicembre 2026",
+    "actions": [
+      {"subject": "contratto", "attr": "inizio", "value": "1 gennaio 2025"},
+      {"subject": "contratto", "attr": "durata_base", "value": "1 anno"},
+      {"subject": "contratto", "attr": "durata_totale", "value": "2 anni"},
+      {"subject": "contratto", "attr": "fine", "value": "31 dicembre 2026"}
+    ]
+  },
+  {
+    "id": "temp_009",
+    "domain": "legal",
+    "level": 2,
+    "history": [
+      "La domanda scade il 15 maggio.",
+      "La scadenza è stata prorogata al 30 maggio."
+    ],
+    "question": "Fino a quando posso presentare la domanda?",
+    "answer": "30 maggio",
+    "actions": [
+      {"subject": "domanda", "attr": "scadenza", "value": "15 maggio"},
+      {"subject": "domanda", "attr": "scadenza", "value": "30 maggio"}
+    ]
+  },
+  {
+    "id": "temp_010",
+    "domain": "legal",
+    "level": 1,
+    "history": [
+      "Il prestito dura 5 anni a partire da oggi.",
+      "Oggi è il 1° gennaio 2025."
+    ],
+    "question": "Quando termina il prestito?",
+    "answer": "1 gennaio 2030",
+    "actions": [
+      {"subject": "prestito", "attr": "inizio", "value": "1 gennaio 2025"},
+      {"subject": "prestito", "attr": "fine", "value": "1 gennaio 2030"}
+    ]
+  },
+
+  {
+    "id": "rel_001",
+    "domain": "family",
+    "level": 2,
+    "history": [
+      "Mario è il coniuge di Anna.",
+      "Mario e Anna hanno divorziato."
+    ],
+    "question": "Chi è il coniuge attuale di Mario?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Mario", "attr": "coniuge", "value": "Anna"},
+      {"subject": "Mario", "attr": "coniuge", "value": "nessuno"}
+    ]
+  },
+  {
+    "id": "rel_002",
+    "domain": "family",
+    "level": 2,
+    "history": [
+      "Luca è il padre di Matteo.",
+      "Matteo è stato adottato da Paolo."
+    ],
+    "question": "Chi è il padre legale di Matteo ora?",
+    "answer": "Paolo",
+    "actions": [
+      {"subject": "Matteo", "attr": "padre_biologico", "value": "Luca"},
+      {"subject": "Matteo", "attr": "padre_legale", "value": "Paolo"}
+    ]
+  },
+  {
+    "id": "rel_003",
+    "domain": "family",
+    "level": 3,
+    "history": [
+      "Giuseppe è il tutore di Chiara.",
+      "Chiara compie 18 anni.",
+      "La tutela termina automaticamente."
+    ],
+    "question": "Chi è il tutore attuale di Giuseppe?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Chiara", "attr": "età", "value": "17"},
+      {"subject": "Chiara", "attr": "età", "value": "18"},
+      {"subject": "Giuseppe", "attr": "tutore_di", "value": "Chiara"},
+      {"subject": "Giuseppe", "attr": "tutore_di", "value": "nessuno"}
+    ]
+  },
+  {
+    "id": "rel_004",
+    "domain": "family",
+    "level": 2,
+    "history": [
+      "Sofia è la madre di Elena.",
+      "Sofia perde la patria potestà."
+    ],
+    "question": "Chi è la madre legale attuale di Elena?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Sofia", "attr": "madre_di", "value": "Elena"},
+      {"subject": "Sofia", "attr": "madre_legale_di", "value": "nessuno"}
+    ]
+  },
+  {
+    "id": "rel_005",
+    "domain": "family",
+    "level": 1,
+    "history": [
+      "Paolo è il fratello di Marco.",
+      "Marco muore."
+    ],
+    "question": "Chi è il fratello di Marco?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "Paolo", "attr": "fratello_di", "value": "Marco"}
+    ]
+  },
+  {
+    "id": "rel_006",
+    "domain": "family",
+    "level": 3,
+    "history": [
+      "Anna è la rappresentante legale di Luca.",
+      "Luca compie 18 anni.",
+      "La rappresentanza legale cessa."
+    ],
+    "question": "Chi è la rappresentante legale attuale di Luca?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Luca", "attr": "età", "value": "17"},
+      {"subject": "Luca", "attr": "età", "value": "18"},
+      {"subject": "Anna", "attr": "rappresentante_legale_di", "value": "Luca"},
+      {"subject": "Anna", "attr": "rappresentante_legale_di", "value": "nessuno"}
+    ]
+  },
+  {
+    "id": "rel_007",
+    "domain": "family",
+    "level": 2,
+    "history": [
+      "Elena è la curatrice di Giuseppe.",
+      "Giuseppe guarisce e non ha più bisogno di curatela."
+    ],
+    "question": "Chi è la curatrice attuale di Giuseppe?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Elena", "attr": "curatrice_di", "value": "Giuseppe"},
+      {"subject": "Elena", "attr": "curatrice_di", "value": "nessuno"}
+    ]
+  },
+  {
+    "id": "rel_008",
+    "domain": "family",
+    "level": 1,
+    "history": [
+      "Roberto è il datore di lavoro di Chiara.",
+      "Chiara lascia il lavoro."
+    ],
+    "question": "Chi è il datore di lavoro attuale di Chiara?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Roberto", "attr": "datore_di", "value": "Chiara"},
+      {"subject": "Roberto", "attr": "datore_di", "value": "nessuno"}
+    ]
+  },
+  {
+    "id": "rel_010",
+    "domain": "family",
+    "level": 1,
+    "history": [
+      "Sofia è la collega di Anna.",
+      "Sofia cambia azienda."
+    ],
+    "question": "Sofia è ancora la collega di Anna?",
+    "answer": "no",
+    "actions": [
+      {"subject": "Sofia", "attr": "collega_di", "value": "Anna"},
+      {"subject": "Sofia", "attr": "collega_di", "value": "nessuno"}
+    ]
+  },
+
+  {
+    "id": "log_001",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se il reddito è superiore a 1500 euro, il cliente è affidabile.",
+      "Il reddito di Giuseppe è 1400 euro."
+    ],
+    "question": "Giuseppe è affidabile?",
+    "answer": "no",
+    "actions": [
+      {"subject": "regola", "attr": "soglia_affidabilità", "value": "1500"},
+      {"subject": "Giuseppe", "attr": "reddito", "value": "1400"},
+      {"subject": "Giuseppe", "attr": "affidabile", "value": "no"}
+    ]
+  },
+  {
+    "id": "log_002",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se le rate saltate sono 0, il cliente è affidabile.",
+      "Marco ha 0 rate saltate.",
+      "Marco salta una rata."
+    ],
+    "question": "Marco è affidabile ora?",
+    "answer": "no",
+    "actions": [
+      {"subject": "regola", "attr": "rate_max_affidabile", "value": "0"},
+      {"subject": "Marco", "attr": "rate_saltate", "value": "0"},
+      {"subject": "Marco", "attr": "affidabile", "value": "sì"},
+      {"subject": "Marco", "attr": "rate_saltate", "value": "1"},
+      {"subject": "Marco", "attr": "affidabile", "value": "no"}
+    ]
+  },
+  {
+    "id": "log_003",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Un cliente è a rischio se reddito < 1200 e rate > 1.",
+      "Il reddito di Anna è 1100 euro.",
+      "Anna ha 2 rate saltate."
+    ],
+    "question": "Anna è a rischio?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "rischio_condizione", "value": "reddito<1200_e_rate>1"},
+      {"subject": "Anna", "attr": "reddito", "value": "1100"},
+      {"subject": "Anna", "attr": "rate_saltate", "value": "2"},
+      {"subject": "Anna", "attr": "a_rischio", "value": "sì"}
+    ]
+  },
+  {
+    "id": "log_004",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se il lavoro è autonomo, il reddito deve essere > 1800 per essere affidabile.",
+      "Luca è autonomo.",
+      "Luca guadagna 1700 euro."
+    ],
+    "question": "Luca è affidabile?",
+    "answer": "no",
+    "actions": [
+      {"subject": "regola", "attr": "soglia_autonomo", "value": "1800"},
+      {"subject": "Luca", "attr": "lavoro", "value": "autonomo"},
+      {"subject": "Luca", "attr": "reddito", "value": "1700"},
+      {"subject": "Luca", "attr": "affidabile", "value": "no"}
+    ]
+  },
+  {
+    "id": "log_005",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se l'età è < 25 o > 60, il cliente è a rischio.",
+      "Paolo ha 23 anni."
+    ],
+    "question": "Paolo è a rischio?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "età_rischio", "value": "25-60"},
+      {"subject": "Paolo", "attr": "età", "value": "23"},
+      {"subject": "Paolo", "attr": "a_rischio", "value": "sì"}
+    ]
+  },
+  {
+    "id": "log_006",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se il prestito richiesto è > 20000 euro, serve garante.",
+      "Chiara richiede 25000 euro."
+    ],
+    "question": "Chiara ha bisogno di un garante?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "soglia_garante", "value": "20000"},
+      {"subject": "Chiara", "attr": "prestito_richiesto", "value": "25000"},
+      {"subject": "Chiara", "attr": "necessita_garante", "value": "sì"}
+    ]
+  },
+  {
+    "id": "log_007",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se il reddito è >= 2000, il cliente è affidabile.",
+      "Marco guadagna 2100 euro."
+    ],
+    "question": "Marco è affidabile?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "soglia_alta", "value": "2000"},
+      {"subject": "Marco", "attr": "reddito", "value": "2100"},
+      {"subject": "Marco", "attr": "affidabile", "value": "sì"}
+    ]
+  },
+  {
+    "id": "log_008",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se le rate saltate sono >= 3, il cliente è inaffidabile.",
+      "Elena ha 3 rate saltate."
+    ],
+    "question": "Elena è inaffidabile?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "rate_limite", "value": "3"},
+      {"subject": "Elena", "attr": "rate_saltate", "value": "3"},
+      {"subject": "Elena", "attr": "inaffidabile", "value": "sì"}
+    ]
+  },
+  {
+    "id": "log_009",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se il lavoro è a tempo indeterminato, il cliente è affidabile.",
+      "Giuseppe ha un contratto a tempo indeterminato."
+    ],
+    "question": "Giuseppe è affidabile?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "lavoro_sicuro", "value": "tempo indeterminato"},
+      {"subject": "Giuseppe", "attr": "lavoro", "value": "tempo indeterminato"},
+      {"subject": "Giuseppe", "attr": "affidabile", "value": "sì"}
+    ]
+  },
+  {
+    "id": "log_010",
+    "domain": "finance",
+    "level": 3,
+    "history": [
+      "Se il reddito è < 1000, il cliente è inaffidabile.",
+      "Roberto guadagna 950 euro."
+    ],
+    "question": "Roberto è inaffidabile?",
+    "answer": "sì",
+    "actions": [
+      {"subject": "regola", "attr": "reddito_minimo", "value": "1000"},
+      {"subject": "Roberto", "attr": "reddito", "value": "950"},
+      {"subject": "Roberto", "attr": "inaffidabile", "value": "sì"}
+    ]
+  }
+]
